@@ -30,28 +30,28 @@ Shika's lab:
 	key(enter)
 
 Copy to server Mike:
- 	"scp -r ./* eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/"
+ 	"rsync -avz ./* eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/"
 
 Copy from server Mike:
- 	"scp -r eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/ ./"
-	key(left:4)
+ 	"rsync -avz eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/ ./"
+	key(left:3)
 
 Copy from server Renan:
- 	"scp -r eansaldo@login02.scripps.edu:/gpfs/group/de_carvalho/ ./"
-	key(left:4)
+ 	"rsync -avz eansaldo@login02.scripps.edu:/gpfs/group/de_carvalho/ ./"
+	key(left:3)
 
 Copy from server Shika:
- 	"scp -r eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/Ramanan_collaboration/ ./"
-	key(left:4)
+ 	"rsync -avz eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/Ramanan_collaboration/ ./"
+	key(left:3)
 
 Copy to server Renan:
- 	"scp -r ./* eansaldo@login02.scripps.edu:/gpfs/group/de_carvalho/"
+ 	"rsync -avz ./* eansaldo@login02.scripps.edu:/gpfs/group/de_carvalho/"
 
 Copy to server Shika:
- 	"scp -r ./* eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/Ramanan_collaboration/"
+ 	"rsync -avz ./* eansaldo@login02.scripps.edu:/gpfs/group/constantinides/Eduard_Ansaldo/Ramanan_collaboration/"
 
 Copy to server scripts:
- 	"scp -r ./* eansaldo@login02.scripps.edu:~/scripts/"
+ 	"rsync -avz ./* eansaldo@login02.scripps.edu:~/scripts/"
 	key(left:40)
 
 katie upper:

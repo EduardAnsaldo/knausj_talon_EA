@@ -22,8 +22,13 @@ new graph:
 
 ^bullet: "* "
 placeholder: " PLACEHOLDER"
+figure: '(FIG X)'
+figure <number_small>: 
+    insert('(FIG ')
+    insert(number_small)
+    insert('X)')
 
-insert reference: ' (REFERENCE)'
+    insert reference: ' (REFERENCE)'
 insertreferences: ' (REFERENCES)'
 
 
