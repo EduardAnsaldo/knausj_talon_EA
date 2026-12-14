@@ -1,5 +1,6 @@
 #custom vscode commands go here
-app: vscode
+app.bundle: com.microsoft.VSCode
+app.bundle: co.posit.positron
 -
 
 tag(): user.find_and_replace
@@ -32,7 +33,7 @@ symbol hunt [<user.text>]:
     user.vscode("workbench.action.gotoSymbol")
     sleep(50ms)
     insert(text or "")
-
+    
 symbol hunt all [<user.text>]:
     user.vscode("workbench.action.showAllSymbols")
     sleep(50ms)
@@ -241,6 +242,9 @@ terminal toggle: user.vscode_and_wait("workbench.action.terminal.toggleTerminal"
 terminal scroll up: user.vscode("workbench.action.terminal.scrollUp")
 terminal scroll down: user.vscode("workbench.action.terminal.scrollDown")
 terminal <number_small>: user.vscode_terminal(number_small)
+terminal off: 
+    user.vscode_and_wait("workbench.action.terminal.toggleTerminal")
+    user.vscode_and_wait("workbench.action.terminal.toggleTerminal")
 
 task run [<user.text>]:
     user.vscode("workbench.action.tasks.runTask")
@@ -276,11 +280,10 @@ curse redo: user.vscode("cursorRedo")
 select word: user.vscode("editor.action.addSelectionToNextFindMatch")
 skip word: user.vscode("editor.action.moveSelectionToNextFindMatch")
 
-# jupyter
-cell next: user.vscode("notebook.focusNextEditor")
-cell last: user.vscode("notebook.focusPreviousEditor")
-cell run above: user.vscode("notebook.cell.executeCellsAbove")
-cell run: user.vscode("notebook.cell.execute")
-
-install local: user.vscode("workbench.extensions.action.installVSIX")
-preview markdown: user.vscode("markdown.showPreview")
+# Splits (Maybe move to splits.py and splits.talon)
+split max: user.vscode("workbench.action.maximizeEditor")
+split reset: user.vscode("workbench.action.resetViewLocations")
+cross: user.vscode("workbench.action.focusNextGroup")
+crossing: 
+    user.vscode("workbench.action.focusNextGroup")
+    user.vscode("workbench.action.maximizeEditor")

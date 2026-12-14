@@ -426,6 +426,7 @@ def win_event_handler(window):
     elif cached_path:
         clear_lists()
         actions.user.file_manager_hide_pickers()
+    print(path)
 
     cached_path = path
 

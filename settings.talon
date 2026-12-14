@@ -4,7 +4,7 @@ settings():
 
     # Uncomment to set the speech timeout. This is the amount of time after you stop
     # speaking until Talon starts processing the spoken audio. Default is 0.3s.
-    # speech.timeout = 0.3
+    speech.timeout = 0.4
 
     # Uncomment to enable dark mode for talon help menus
     # imgui.dark_mode = true
@@ -12,11 +12,11 @@ settings():
     # If `true`, automatically show the picker GUI when the file manager has focus
     user.file_manager_auto_show_pickers = false
 
-    # Set the number of command lines to display per help page
-    user.help_max_command_lines_per_page = 50
+    # Set the max number of command lines per page in help
+    user.help_max_command_lines_per_page = 40
 
-    # Set the number of contexts to display per help page
-    user.help_max_contexts_per_page = 20
+    # Set the max number of contexts display per page in help
+    user.help_max_contexts_per_page = 30
 
     # Uncomment to always sort help contexts alphabetically.
     # user.help_sort_contexts_by_specificity = false
@@ -25,7 +25,7 @@ settings():
     user.mouse_continuous_scroll_amount = 8
 
     # Set the scroll multiplier for gaze scroll
-    user.mouse_gaze_scroll_speed_multiplier = 1.0
+    user.mouse_gaze_scroll_speed_multiplier = 0.5
 
     # Set the maximum acceleration factor when scrolling continuously. 1=constant speed/no acceleration.
     user.mouse_continuous_scroll_acceleration = 1
@@ -40,7 +40,7 @@ settings():
     # 0 = off
     # 1 = on with eyetracker but not zoom mouse mode
     # 2 = on but not with zoom mouse mode
-    user.mouse_enable_pop_click = 1
+    user.mouse_enable_pop_click = 0
 
     # If `true`, use a hissing noise to scroll continuously
     user.mouse_enable_hiss_scroll = false
@@ -126,7 +126,7 @@ settings():
 
 # Uncomment to enable the curse yes/curse no commands (show/hide mouse cursor).
 # See issue #688 for more detail: https://github.com/talonhub/community/issues/688
-# tag(): user.mouse_cursor_commands_enable
+tag(): user.mouse_cursor_commands_enable
 
 # Uncomment below enable pop_twice_to_wake
 # Without this tag noise_trigger_pop is usually associated with pop to click actions
@@ -146,4 +146,4 @@ settings():
 
 # Uncomment the below to enable the experimental window layout commands
 # defined in window_layout.talon
-# tag(): user.experimental_window_layout
+tag(): user.experimental_window_layout

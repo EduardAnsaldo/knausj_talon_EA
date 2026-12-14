@@ -41,6 +41,10 @@ list six:
 
 {user.markdown_code_block_language} block:
     user.insert_snippet("```{markdown_code_block_language}\n$0\n```")
+    
+caption: 
+    '![Caption]()'
+    key(left:1)
 
 link: user.insert_snippet_by_name("link")
 link clip: user.markdown_insert_link(clip.text())

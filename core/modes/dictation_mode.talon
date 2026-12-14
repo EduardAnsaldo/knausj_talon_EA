@@ -1,3 +1,4 @@
+experiment: anchor-file
 mode: dictation
 -
 
@@ -13,6 +14,26 @@ no space | no-space: user.dictation_format_no_space()
 ^cap that$: user.dictation_reformat_cap()
 ^(no cap | no-caps) that$: user.dictation_reformat_no_cap()
 ^(no space | no-space) that$: user.dictation_reformat_no_space()
+
+# Eduard Commands
+new graph:
+    edit.line_insert_down()
+    edit.line_insert_down()
+    user.dictation_format_reset()
+
+^bullet: "* "
+placeholder: " PLACEHOLDER"
+figure: '(FIG X)'
+figure <number_small>: 
+    insert('(FIG ')
+    insert(number_small)
+    insert('X)')
+
+    insert reference: ' (REFERENCE)'
+insertreferences: ' (REFERENCES)'
+
+
+
 
 # Navigation
 go up <number_small> (line | lines):

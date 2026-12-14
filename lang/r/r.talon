@@ -34,9 +34,9 @@ using <user.code_libraries>:
     insert("::")
 
 # R specific commands
-chain | pipe that:
+(chain | pipe that) down:
     key(end)
-    insert(" %>%")
+    " |>"
     key(enter)
 
 op pipe: " %>% "
@@ -57,3 +57,5 @@ is not N A: user.insert_between("!is.na(", ")")
 
 named arg {user.code_parameter_name}:
     user.code_insert_named_argument(code_parameter_name)
+
+run it: key(ctrl-enter)

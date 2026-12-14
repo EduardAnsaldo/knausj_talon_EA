@@ -1,5 +1,4 @@
-os: windows
-and app: Outlook
+app: outlook_win
 -
 
 archive: key(alt h o 1)
@@ -10,3 +9,6 @@ Reply: key(ctrl-r)
 Reply all: key(ctrl-shift-r)
 Forward: key(ctrl-f)
 accept: key(shift-f10 c c enter)
+go mail: key(ctrl-1)
+go calendar: key(ctrl-2)
+go contacts: key(ctrl-3)
