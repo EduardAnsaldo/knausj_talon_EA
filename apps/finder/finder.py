@@ -5,7 +5,7 @@ try:
 except ImportError:
     pass
 
-import os.path
+from talon import Context, actions, ui
 
 from talon import Context, Module, actions, app, ui
 
@@ -50,19 +50,19 @@ class UserActions:
             )
 
     def file_manager_terminal_here():
-        if ui.active_window().title == "":
-            return  # likely a modal window
-        try:
-            target = (
-                finder().Finder_windows[1].target.get(resulttype=k.alias, timeout=0.1)
-            )
-        except CommandError:
-            return  # fails with some windows, e.g. AirDrop window
+        from talon.mac import applescript
 
-        terminal = actions.user.launch_or_focus_bundle(
-            bundle="com.apple.Terminal"
-        ).appscript()
-        terminal.open(target)
+        applescript.run(r"""
+        tell application "Finder"
+            set myWin to window 1
+            set thePath to (quoted form of POSIX path of (target of myWin as alias))
+            tell application "Terminal"
+                activate
+                tell window 1
+                    do script "cd " & thePath
+                end tell
+            end tell
+        end tell""")
 
     def file_manager_show_properties():
         """Shows the properties for the file"""

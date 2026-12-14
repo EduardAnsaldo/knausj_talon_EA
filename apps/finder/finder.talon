@@ -1,6 +1,7 @@
 os: mac
 app: finder
 -
+
 tag(): user.address
 tag(): user.file_manager
 tag(): user.navigation
@@ -29,6 +30,10 @@ trash that: key(cmd-backspace)
 empty trash: key(cmd-shift-backspace)
 go trash: user.finder_open_trash()
 
+hidden [files] toggle: key(cmd-shift-.)
+
+hide [finder]: key(cmd-h)
+hide others: app.window_hide_others()
 open that: key(cmd-down)
 move it here: key(cmd-alt-v)
 eject that: key(cmd-e)

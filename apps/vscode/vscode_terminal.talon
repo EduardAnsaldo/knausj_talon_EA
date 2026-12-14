@@ -5,7 +5,7 @@ app.bundle: com.microsoft.VSCode
 # See [our vscode docs](./README.md#terminal)
 win.title: /focus:\[Terminal\]/
 -
-# makes the commands in terminal.talon available
+
 tag(): terminal
 
 # use readline keybindings for various editing commands

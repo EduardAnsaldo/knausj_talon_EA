@@ -3,6 +3,7 @@ and app.name: WindowsTerminal.exe
 os: windows
 and app.exe: windowsterminal.exe
 -
+
 # makes the commands in terminal.talon available
 tag(): terminal
 
@@ -16,7 +17,6 @@ tag(): user.anaconda
 # tag(): user.kubectl
 
 tag(): user.tabs
-# TODO: file_manager
 tag(): user.splits
 
 settings open: key(ctrl-,)
